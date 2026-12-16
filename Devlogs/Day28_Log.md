@@ -3,89 +3,85 @@
 > **Date:** 16 December 2026  
 > **Project:** System: T-0  
 > **Focus:** Profile overflow menu, quick account actions, and visual polish  
-> **Status:** Implemented; Android screenshots supplied by the developer
+> **Status:** Implemented; Android screenshots and user-reported interactions reviewed
 
 <p align="center">
-  <strong>A cleaner three-dot menu. The important actions are now one tap away.</strong>
+
+### SYSTEM: T-0 · PROFILE QUICK ACTIONS
+
+**A compact menu for the actions users reach for most.**
+
 </p>
 
 ---
 
-## 📱 Android Preview
+## ✨ The menu
 
-| Profile quick menu | Settings destination |
-|---|---|
-| ![Profile menu](./assets/day28-profile-menu.webp) | ![Settings screen](./assets/day28-settings.webp) |
+| ⚙️ Settings | ⓘ Help & Feedback | ☆ Rate App |
+|:---:|:---:|:---:|
+| Opens existing Settings screen | “Coming soon” message | “Coming soon” message |
 
-| Help & Feedback | Rate App |
-|---|---|
-| ![Help and feedback placeholder](./assets/day28-help-feedback.webp) | ![Rate app placeholder](./assets/day28-rate-app.webp) |
+**Visual direction:** compact anchored card · opaque light-purple tint · dark icons and labels · normal-weight typography · subtle border and shadow.
 
----
-
-## ✨ What shipped
-
-| Area | Day 28 result |
-|---|---|
-| Entry point | Three-dot button on Profile opens a compact anchored menu |
-| Settings | Closes the menu and opens the existing Settings screen |
-| Help & Feedback | Shows a temporary “Coming soon” message |
-| Rate App | Shows a temporary “Coming soon” message |
-| Visual style | Opaque light surface, subtle theme tint, dark icons and readable labels |
-| Menu layout | Compact three-row card aligned below the top-right action |
-
-## 🔀 Interaction map
+## 🔀 Interaction flow
 
 ```mermaid
 flowchart TD
-    A[Profile screen] --> B[Tap three-dot button]
-    B --> C[Compact quick menu]
+    A([Profile]) --> B[Tap three-dot button]
+    B --> C[Quick menu opens]
     C --> D[Settings]
     C --> E[Help & Feedback]
     C --> F[Rate App]
     D --> G[Existing Settings screen]
-    E --> H[Coming soon message]
-    F --> I[Coming soon message]
-    H --> J[Return to Profile]
+    E --> H[Coming soon dialog]
+    F --> I[Coming soon dialog]
+    H --> J([Back to Profile])
     I --> J
 ```
 
-## 🧭 Menu states
+## 🧭 Menu behaviour
 
 ```mermaid
 stateDiagram-v2
     [*] --> Closed
     Closed --> Open: Tap three dots
     Open --> Closed: Tap three dots again
-    Open --> Closed: Select an option
+    Open --> Closed: Select menu option
     Open --> Closed: Tap outside / Android Back
-    Closed --> Settings: Select Settings
+    Closed --> Settings: Choose Settings
     Settings --> Closed: Return to Profile
 ```
 
 ## 🧩 Implementation scope
 
-| File | Change |
+| File | Responsibility |
 |---|---|
-| `src/components/MoreMenu.js` | New reusable menu component; compact styling and menu actions |
-| `src/screens/ProfileScreen.js` | Connects the three-dot button and existing Settings navigation |
+| `src/components/MoreMenu.js` | Reusable compact menu, styling and option actions |
+| `src/screens/ProfileScreen.js` | Opens menu and connects existing Settings navigation |
 
-**Kept unchanged:** `Header.js`, `SettingsScreen.js`, `AppShell.js`, and unrelated screens.
+**Untouched:** `Header.js`, `SettingsScreen.js`, `AppShell.js`, and unrelated screens. No new dependency was added.
 
-## ✅ Device evidence
+## 📲 Android review
 
-- [x] Android screenshot shows the compact three-option menu on Profile.
-- [x] Settings option opens the existing Settings screen.
-- [x] Help & Feedback displays its “Coming soon” dialog.
-- [x] Rate App displays its “Coming soon” dialog.
-- [x] The updated menu uses an opaque surface with dark icons and text.
+The developer supplied Android screenshots showing:
+- [x] Compact three-option menu on the Profile screen.
+- [x] Opaque menu surface with subtle theme colour and dark icons/text.
+- [x] Settings opens the existing Settings screen.
+- [x] Help & Feedback displays “Coming soon.”
+- [x] Rate App displays “Coming soon.”
 
-> **Verification note:** This log records the Android screenshots and interactions shown by the developer. It does not claim automated test coverage. Outside-tap dismissal and Android Back dismissal should be included in the final regression check if they have not already been tested independently.
+> **Test boundary:** These are screenshot-backed, user-reported checks. Automated tests were not run by this documentation update. Independently re-check outside-tap dismissal, Android Back dismissal, and taps on the Profile screen after the menu closes before calling the interaction regression suite complete.
 
-## 🎯 Day 28 outcome
+## 🎯 Day 28 result
 
-The Profile overflow action is now a compact home for the three most relevant quick actions: **Settings, Help & Feedback, and Rate App**. The existing Settings destination was reused; no new navigation system or dependency was introduced.
+The Profile three-dot action now provides three focused shortcuts without adding another navigation system. The existing Settings screen is reused, while Help & Feedback and Rate App remain clearly marked as future integrations.
 
 ---
 
-*System: T-0 · Day 28 Development Log*
+<p align="center">
+
+**SYSTEM: T-0** · DAY 28 COMPLETE
+
+*Small interaction. Cleaner experience.*
+
+</p>
