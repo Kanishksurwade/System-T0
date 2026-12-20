@@ -54,7 +54,7 @@ flowchart LR
 System-T0/
 ├── README.md
 └── Devlogs/
-    ├── Day1_Log.md ... Day28_Log.md
+    ├── Day1_Log.md ... Day29_Log.md
     └── Day25_Flowcharts.drawio
 ```
 
@@ -88,7 +88,8 @@ The app source and full assets are not stored in this documentation repository.
 | [Day 25](Devlogs/Day25_Log.md) | Shop & Premium | UI refinement and flowcharts |
 | [Day 26](Devlogs/Day26_Log.md) | Goals | First Goals implementation |
 | [Day 27](Devlogs/Day27_Log.md) | Goals polish | Timer, popup and battle-scene refinement |
-| **[Day 28](Devlogs/Day28_Log.md)** | **Profile quick menu** | **Settings, Help & Feedback, Rate App, and visual polish** |
+| [Day 28](Devlogs/Day28_Log.md) | Profile quick menu | Settings, Help & Feedback, Rate App, and visual polish |
+| **[Day 29](Devlogs/Day29_Log.md)** | **UI consistency & repair** | **Shop cleanup, shared headers, Profile refinements and Android visual review; Shop navigation polish remains** |
 
 ## Current milestones
 
@@ -99,6 +100,7 @@ The app source and full assets are not stored in this documentation repository.
 - **Progression:** shared task-to-reward integration still requires validation.
 - **Premium:** UI prototype; live subscription/payment integration is not claimed.
 - **Settings:** existing Settings destination is accessible from the Profile quick menu; preferences remain subject to feature completion.
+- **UI consistency:** Day 29 refinements applied; the Shop bottom navigation still needs a final visual alignment pass.
 
 ## Project principles
 
