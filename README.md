@@ -57,7 +57,7 @@ Core rules:
 - Coin balance and reward history are intended to persist locally.
 - The planned cap is **3 active High-priority goals per day**.
 
-**Current implementation checkpoint:** core reward changes have been applied and some Android checks have passed. The Add Goal panel still needs a visible priority selector before High rewards and the High-goal cap can be fully tested. See [Day 31](Devlogs/Day31_Log.md) for the exact checklist.
+**Current implementation checkpoint:** core reward changes have been applied and some Android checks have passed. The Add Goal panel still needs a visible priority selector before High rewards and the High-goal cap can be fully tested. See [Day 33](Devlogs/Day33_Log.md) for the exact checklist.
 
 ## 🧱 Technology & workflow
 
@@ -109,7 +109,7 @@ Follow the build journey day by day:
 | 26–27 | Goals screen, timer and battle-scene polish | [Day 26](Devlogs/Day26_Log.md) · [Day 27](Devlogs/Day27_Log.md) |
 | 28 | Profile quick menu and Settings entry point | [Day 28](Devlogs/Day28_Log.md) |
 | 29 | Shared UI consistency and Profile refinements | [Day 29](Devlogs/Day29_Log.md) |
-| **31** | **Coin ledger, priority-based rewards and Android validation** | **[Day 31 — Coin & Reward System](Devlogs/Day31_Log.md)** |
+| **31** | **Coin ledger, priority-based rewards and Android validation** | **[Day 33 — Coin & Reward System](Devlogs/Day31_Log.md)** |
 
 ## 🚧 Current status & next steps
 
@@ -125,7 +125,7 @@ Follow the build journey day by day:
 - [ ] Connect Shop items to coin balance and ownership
 - [ ] Finish remaining assets, Settings functionality and release preparation
 
-> **Status note:** UI fixes above are user-confirmed. Coin tests are only partially complete; see the Day 31 log. No automated test run or Play Store release is claimed.
+> **Status note:** UI fixes above are user-confirmed. Coin tests are only partially complete; see the Day 33 log. No automated test run or Play Store release is claimed.
 
 ---
 
