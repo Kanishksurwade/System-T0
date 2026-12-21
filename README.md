@@ -1,116 +1,139 @@
 # System: T-0
 
-> A gamified personal productivity app that turns everyday goals into an RPG-inspired journey.
+> **A gamified personal productivity app that turns real-life goals into an RPG-inspired journey.**
 
-System: T-0 is an active Expo / React Native mobile-app project combining daily planning, quests, character customisation, progression, rewards and a distinctive visual identity.
+System: T-0 combines daily quests, calendar planning, character customisation, progression, rewards and a fantasy-inspired visual identity. The project is being built incrementally with a **local-first, privacy-focused** approach.
 
-## Project status
+<p align="center">
 
-**Stage:** Active prototype. The app source and complete asset library are maintained locally; this repository contains project documentation and development logs.
+![Status](https://img.shields.io/badge/Status-Active%20Development-8B5CF6?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Expo-2563EB?style=for-the-badge)
+![Data](https://img.shields.io/badge/Data-Local--First-16A34A?style=for-the-badge)
 
-Development logs distinguish implemented, user-tested, planned and unverified work. A visible navigation item does not necessarily mean its full feature is implemented.
-
-## Product map
-
-| Area | Intended experience |
-|---|---|
-| Profile & character | Player identity, character selection and customisation |
-| Goals / quests | Daily tasks that contribute to progress |
-| Calendar | Date-based planning, task completion and history |
-| Progression | Levels, streaks, XP and rewards |
-| Health & stamina | Game-inspired progress indicators |
-| Widgets & Shop | At-a-glance information and item catalogue |
-| Settings & Premium | Preferences and future premium access |
-
-## Technology & workflow
-
-| Tool | Role |
-|---|---|
-| Expo / React Native / JavaScript | Mobile app runtime and UI |
-| AsyncStorage | Local persistence for Calendar tasks |
-| Expo Go | Physical-device preview and testing |
-| Cursor | Local code editor; changes are applied manually |
-| Claude | Focused code generation |
-| ChatGPT | Planning, technical guidance and code review |
-| Photopea / Canva | Asset preparation and visual design |
-
-Check the local `package.json` before relying on exact dependency versions.
-
-## Development workflow
-
-```mermaid
-flowchart LR
-    A[Inspect current code] --> B[Agree on focused change]
-    B --> C[Claude writes code]
-    C --> D[Apply in Cursor]
-    D --> E[Run Expo]
-    E --> F[Test on device]
-    F --> G[Record verified result]
-```
-
-## Repository structure
-
-```text
-System-T0/
-├── README.md
-└── Devlogs/
-    ├── Day1_Log.md ... Day29_Log.md
-    └── Day25_Flowcharts.drawio
-```
-
-The app source and full assets are not stored in this documentation repository.
-
-## Development log
-
-| Day | Focus | Outcome |
-|---|---|---|
-| [Day 1](Devlogs/Day1_Log.md) | Product concept | Initial idea and direction |
-| [Day 2](Devlogs/Day2_Log.md) | Product and UI planning | Early feature and interface planning |
-| [Day 3](Devlogs/Day3_Log.md) | AI tooling | Coding workflow experiments |
-| [Day 4](Devlogs/Day4_Log.md) | Visual design | Initial visual design work |
-| [Day 5](Devlogs/Day5_Log.md) | App foundation | Expo setup and device preview |
-| [Day 6](Devlogs/Day6_Log.md) | Asset preparation | Character and icon assets |
-| [Day 7](Devlogs/Day7_Log.md) | Profile UI | Profile refinement and setup troubleshooting |
-| [Day 8–10](Devlogs/Day8_Log.md) | Retrospectives | Historical notes |
-| [Day 11](Devlogs/Day11_Log.md) | Profile & character assets | Name, gender selection and character options |
-| [Day 12](Devlogs/Day12_Log.md) | Character-layer planning | Asset inspection and customisation planning |
-| [Day 13](Devlogs/Day13_Log.md) | Character asset preparation | Face and hair assets |
-| [Day 14](Devlogs/Day14_Log.md) | Asset diagnosis | Face alignment investigation |
-| [Day 15](Devlogs/Day15_Log.md) | Customisation redesign | Pre-composed character artwork |
-| [Day 16](Devlogs/Day16_Log.md) | Profile milestone | Profile UI and character catalogue |
-| [Day 17](Devlogs/Day17_Log.md) | Calendar milestone | Task management and persistence |
-| [Day 18](Devlogs/Day18_Log.md) | Widgets planning | Widget concepts and implementation direction |
-| [Day 19–20](Devlogs/Day19_Log.md) | Rest days | No app development recorded |
-| [Day 21](Devlogs/Day21_Log.md) | Widget Store | First Widget Store visual and Android checks |
-| [Day 22](Devlogs/Day22_Log.md) | Streak Guardian | Mascot mood direction and shared-progress plan |
-| [Day 23](Devlogs/Day23_Log.md) | Widget / progress work | See daily implementation record |
-| [Day 24](Devlogs/Day24_Log.md) | Shop | Shop implementation record |
-| [Day 25](Devlogs/Day25_Log.md) | Shop & Premium | UI refinement and flowcharts |
-| [Day 26](Devlogs/Day26_Log.md) | Goals | First Goals implementation |
-| [Day 27](Devlogs/Day27_Log.md) | Goals polish | Timer, popup and battle-scene refinement |
-| [Day 28](Devlogs/Day28_Log.md) | Profile quick menu | Settings, Help & Feedback, Rate App, and visual polish |
-| **[Day 29](Devlogs/Day29_Log.md)** | **UI consistency & repair** | **Shop cleanup, shared headers, Profile refinements and Android visual review; Shop navigation polish remains** |
-
-## Current milestones
-
-- **Profile:** functional profile and character experience.
-- **Calendar:** current task-management scope implemented and user-tested.
-- **Goals:** initial implementation and timer/popup polish recorded.
-- **Widgets and Shop:** implementation and scope documented in their daily logs.
-- **Progression:** shared task-to-reward integration still requires validation.
-- **Premium:** UI prototype; live subscription/payment integration is not claimed.
-- **Settings:** existing Settings destination is accessible from the Profile quick menu; preferences remain subject to feature completion.
-- **UI consistency:** Day 29 refinements applied; the Shop bottom navigation still needs a final visual alignment pass.
-
-## Project principles
-
-- **Simple to use:** essential actions should be obvious.
-- **Incremental development:** prefer focused changes over broad rewrites.
-- **Preserve working features:** regression-test existing screens.
-- **Device-first validation:** syntax checks alone do not prove a feature works.
-- **Accurate documentation:** separate tested features from prototypes and plans.
-- **Sustainable workflow:** keep project decisions outside individual AI chats.
+</p>
 
 ---
 
-*System: T-0 is a work in progress. Product scope, visuals and technical architecture may evolve as implementation continues.*
+## 🧭 The vision
+
+Turn everyday productivity into a personal RPG loop:
+
+```mermaid
+flowchart LR
+    A[Plan goals] --> B[Complete quests]
+    B --> C[Earn coins & progress]
+    C --> D[Customise your character]
+    D --> E[Return stronger tomorrow]
+```
+
+## 🗺️ Product areas
+
+| Area | What it is for |
+|---|---|
+| 👤 Profile & Character | Player identity, character selection and customisation |
+| ⚔️ Goals | Daily goals presented as quests |
+| 📅 Calendar | Date-based planning, completion and history |
+| 📈 Progression | Levels, streaks and rewards |
+| 🧩 Widgets | At-a-glance progress and app features |
+| 🛒 Shop | Items and character customisation catalogue |
+| ⚙️ Settings | App preferences and information |
+| 💎 Premium | Future premium experience; payments are not yet implemented |
+
+## 🪙 Reward economy — first version
+
+The current reward design is intentionally easy to understand:
+
+| Priority | Reward |
+|---|---:|
+| 🔥 High | **10 coins** |
+| ⭐ Normal | **5 coins** |
+| 🌱 Low | **5 coins** |
+
+Core rules:
+- A goal should pay only on its first completion.
+- Unticking, reticking or deleting a rewarded goal must not duplicate or remove earned coins.
+- The reward amount is fixed when first earned.
+- Existing completed goals should not receive retroactive rewards.
+- Coin balance and reward history are intended to persist locally.
+- The planned cap is **3 active High-priority goals per day**.
+
+**Current implementation checkpoint:** core reward changes have been applied and some Android checks have passed. The Add Goal panel still needs a visible priority selector before High rewards and the High-goal cap can be fully tested. See [Day 31](Devlogs/Day31_Log.md) for the exact checklist.
+
+## 🧱 Technology & workflow
+
+| Tool | Role |
+|---|---|
+| Expo / React Native / JavaScript | Mobile app |
+| AsyncStorage | On-device persistence |
+| Expo Go | Android preview and hands-on testing |
+| Cursor | Local code editing |
+| Claude | Focused implementation |
+| ChatGPT | Planning, review and documentation |
+| Canva / Photopea | Visual and asset preparation |
+
+The repository is primarily a **development journal and project documentation hub**. The app source and full asset library are maintained locally and are not included here.
+
+## 🔐 Product principles
+
+- **Local-first:** user data stays on the device.
+- **No account requirement:** use the app directly.
+- **No cloud backend:** no Firebase, Supabase or cloud database.
+- **No unnecessary tracking:** privacy and simplicity come first.
+- **Small, safe changes:** inspect before editing; avoid broad rewrites.
+- **Test on a real device:** do not label untested work as complete.
+- **Honest progress logs:** separate implemented, tested, pending and planned features.
+
+## 🛠️ Development workflow
+
+```mermaid
+flowchart TD
+    A[Inspect current implementation] --> B[Agree on one focused task]
+    B --> C[Generate minimal code changes]
+    C --> D[Apply changes in Cursor]
+    D --> E[Run the app]
+    E --> F[Test on Android]
+    F --> G[Document verified results]
+```
+
+## 📚 Development log
+
+Follow the build journey day by day:
+
+| Day | Focus | Log |
+|---|---|---|
+| 1–7 | Product concept, planning, design and app foundation | [Early development](Devlogs/Day1_Log.md) |
+| 8–10 | Retrospectives | [Day 8](Devlogs/Day8_Log.md) |
+| 11–18 | Profile, character assets and Calendar | [Day 11](Devlogs/Day11_Log.md) · [Day 17](Devlogs/Day17_Log.md) |
+| 19–20 | Rest days | [Day 19](Devlogs/Day19_Log.md) |
+| 21–25 | Widgets, Streak Guardian, Shop and Premium UI | [Day 21](Devlogs/Day21_Log.md) · [Day 25](Devlogs/Day25_Log.md) |
+| 26–27 | Goals screen, timer and battle-scene polish | [Day 26](Devlogs/Day26_Log.md) · [Day 27](Devlogs/Day27_Log.md) |
+| 28 | Profile quick menu and Settings entry point | [Day 28](Devlogs/Day28_Log.md) |
+| 29 | Shared UI consistency and Profile refinements | [Day 29](Devlogs/Day29_Log.md) |
+| **31** | **Coin ledger, priority-based rewards and Android validation** | **[Day 31 — Coin & Reward System](Devlogs/Day31_Log.md)** |
+
+## 🚧 Current status & next steps
+
+- [x] Profile quick menu and Settings entry point
+- [x] Shop bottom navigation visual repair
+- [x] Profile dropdown outside-tap dismissal repair
+- [x] Initial local coin/reward implementation applied
+- [ ] Add High / Normal / Low capsule selector to Add Goal
+- [ ] Verify High reward (10 coins) and 3-active-High limit
+- [ ] Verify coin balance after full app restart
+- [ ] Complete reward-system regression checks
+- [ ] Design XP and level progression
+- [ ] Connect Shop items to coin balance and ownership
+- [ ] Finish remaining assets, Settings functionality and release preparation
+
+> **Status note:** UI fixes above are user-confirmed. Coin tests are only partially complete; see the Day 31 log. No automated test run or Play Store release is claimed.
+
+---
+
+<p align="center">
+
+### ⚔️ SYSTEM: T-0
+**Make your goals quests. Make progress visible.**
+
+*Built one focused step at a time.*
+
+</p>
